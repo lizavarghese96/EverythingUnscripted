@@ -1,0 +1,1625 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Everything Unscripted | Documentary Wedding Photography India</title>
+<meta name="description" content="Documentary wedding photography by Grefin Varghese. Featured in Vogue, Brides of Sabyasachi. 500+ weddings across India. Capturing unscripted moments with fashion-informed storytelling.">
+<meta name="keywords" content="luxury wedding photographer India, documentary wedding photography, Hyderabad wedding photographer, destination wedding photographer India">
+<meta property="og:title" content="Everything Unscripted | Documentary Wedding Photography">
+<meta property="og:description" content="We chronicle weddings as they unfold—ritual, emotion, memory, and unguarded truth.">
+<meta property="og:type" content="website">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,300;0,400;0,500;0,600;1,300;1,400;1,500;1,600&family=Jost:wght@200;300;400&display=swap" rel="stylesheet">
+<style>
+  *, *::before, *::after { margin: 0; padding: 0; box-sizing: border-box; }
+
+  :root {
+    --cream: #F5F0E8;
+    --cream-dark: #EDE7D9;
+    --cream-mid: #E8E1D4;
+    --ink: #1A1815;
+    --ink-soft: #2C2820;
+    --warm-gray: #6B6459;
+    --warm-gray-light: #9A9089;
+    --gold: #C4A96B;
+    --red-accent: #8B1A1A;
+    --serif: 'Cormorant Garamond', 'Georgia', serif;
+    --sans: 'Jost', 'Helvetica Neue', sans-serif;
+    --nav-height: 72px;
+    --transition: cubic-bezier(0.4, 0, 0.2, 1);
+  }
+
+  html { scroll-behavior: smooth; font-size: 16px; }
+  body {
+    font-family: var(--sans);
+    background: var(--cream);
+    color: var(--ink);
+    overflow-x: hidden;
+    -webkit-font-smoothing: antialiased;
+  }
+
+  /* ─── SCROLLBAR ─────────────────────────── */
+  ::-webkit-scrollbar { width: 3px; }
+  ::-webkit-scrollbar-track { background: var(--cream); }
+  ::-webkit-scrollbar-thumb { background: var(--warm-gray-light); }
+
+  /* ─── NAVIGATION ─────────────────────────── */
+  nav {
+    position: fixed; top: 0; left: 0; right: 0; z-index: 100;
+    height: var(--nav-height);
+    display: flex; align-items: center; justify-content: space-between;
+    padding: 0 48px;
+    transition: background 0.5s var(--transition), backdrop-filter 0.5s;
+  }
+  nav.scrolled {
+    background: rgba(245, 240, 232, 0.92);
+    backdrop-filter: blur(12px);
+    border-bottom: 0.5px solid rgba(26,24,21,0.12);
+  }
+  .nav-logo {
+    font-family: var(--serif);
+    font-size: 15px;
+    font-weight: 400;
+    letter-spacing: 0.08em;
+    color: var(--ink);
+    text-decoration: none;
+    line-height: 1.2;
+  }
+  .nav-logo span { display: block; font-style: italic; font-size: 20px; letter-spacing: 0; }
+  .nav-links { display: flex; gap: 40px; list-style: none; }
+  .nav-links a {
+    font-family: var(--sans);
+    font-size: 11px;
+    font-weight: 300;
+    letter-spacing: 0.18em;
+    text-transform: uppercase;
+    color: var(--ink);
+    text-decoration: none;
+    position: relative;
+    padding-bottom: 2px;
+    transition: color 0.3s;
+  }
+  .nav-links a::after {
+    content: '';
+    position: absolute; bottom: 0; left: 0;
+    width: 0; height: 0.5px;
+    background: var(--ink);
+    transition: width 0.4s var(--transition);
+  }
+  .nav-links a:hover::after, .nav-links a.active::after { width: 100%; }
+
+  .nav-cta {
+    font-family: var(--sans);
+    font-size: 10px;
+    font-weight: 300;
+    letter-spacing: 0.2em;
+    text-transform: uppercase;
+    color: var(--ink);
+    text-decoration: none;
+    border: 0.5px solid rgba(26,24,21,0.5);
+    padding: 10px 24px;
+    transition: all 0.3s;
+  }
+  .nav-cta:hover { background: var(--ink); color: var(--cream); }
+
+  /* Hamburger */
+  .hamburger { display: none; flex-direction: column; gap: 5px; cursor: pointer; background: none; border: none; padding: 4px; }
+  .hamburger span { display: block; width: 24px; height: 0.5px; background: var(--ink); transition: all 0.3s; }
+  .hamburger.open span:nth-child(1) { transform: translateY(5.5px) rotate(45deg); }
+  .hamburger.open span:nth-child(2) { opacity: 0; }
+  .hamburger.open span:nth-child(3) { transform: translateY(-5.5px) rotate(-45deg); }
+
+  .mobile-menu {
+    position: fixed; inset: 0; z-index: 99;
+    background: var(--cream);
+    display: flex; flex-direction: column; align-items: center; justify-content: center; gap: 48px;
+    opacity: 0; pointer-events: none;
+    transition: opacity 0.4s;
+  }
+  .mobile-menu.open { opacity: 1; pointer-events: all; }
+  .mobile-menu a {
+    font-family: var(--serif);
+    font-size: 42px;
+    font-weight: 300;
+    font-style: italic;
+    color: var(--ink);
+    text-decoration: none;
+    letter-spacing: 0.02em;
+    transition: color 0.3s;
+  }
+  .mobile-menu a:hover { color: var(--red-accent); }
+
+  /* ─── PAGES ─────────────────────────────── */
+  .page { display: none; }
+  .page.active { display: block; }
+
+  /* ─── HERO ───────────────────────────────── */
+  .hero {
+    height: 100vh; min-height: 640px;
+    position: relative;
+    display: flex; align-items: flex-end;
+    overflow: hidden;
+  }
+  .hero-bg {
+    position: absolute; inset: 0;
+    background: linear-gradient(180deg, rgba(26,24,21,0.2) 0%, rgba(26,24,21,0.6) 100%);
+    z-index: 1;
+  }
+  .hero-image-placeholder {
+    position: absolute; inset: 0;
+    background:
+      repeating-linear-gradient(
+        0deg,
+        transparent,
+        transparent 2px,
+        rgba(26,24,21,0.02) 2px,
+        rgba(26,24,21,0.02) 4px
+      ),
+      linear-gradient(135deg, #2C2820 0%, #1A1815 40%, #3D3530 70%, #1A1815 100%);
+  }
+  /* Simulated photo texture */
+  .hero-image-placeholder::after {
+    content: '';
+    position: absolute; inset: 0;
+    background: radial-gradient(ellipse at 30% 60%, rgba(196,169,107,0.15) 0%, transparent 60%),
+                radial-gradient(ellipse at 70% 20%, rgba(245,240,232,0.08) 0%, transparent 50%);
+  }
+  .hero-content {
+    position: relative; z-index: 2;
+    padding: 0 64px 80px;
+    max-width: 900px;
+  }
+  .hero-eyebrow {
+    font-family: var(--sans);
+    font-size: 10px;
+    font-weight: 300;
+    letter-spacing: 0.3em;
+    text-transform: uppercase;
+    color: rgba(245,240,232,0.6);
+    margin-bottom: 20px;
+    opacity: 0;
+    transform: translateY(20px);
+    animation: fadeUp 1s 0.3s var(--transition) forwards;
+  }
+  .hero-title {
+    font-family: var(--serif);
+    font-size: clamp(72px, 10vw, 130px);
+    font-weight: 300;
+    line-height: 0.9;
+    color: var(--cream);
+    letter-spacing: -0.02em;
+    margin-bottom: 32px;
+    opacity: 0;
+    transform: translateY(30px);
+    animation: fadeUp 1.2s 0.5s var(--transition) forwards;
+  }
+  .hero-title em { font-style: italic; color: rgba(245,240,232,0.8); }
+  .hero-sub {
+    font-family: var(--sans);
+    font-size: 13px;
+    font-weight: 200;
+    letter-spacing: 0.12em;
+    line-height: 2;
+    color: rgba(245,240,232,0.7);
+    max-width: 420px;
+    margin-bottom: 48px;
+    opacity: 0;
+    transform: translateY(20px);
+    animation: fadeUp 1s 0.8s var(--transition) forwards;
+  }
+  .hero-actions {
+    display: flex; align-items: center; gap: 40px;
+    opacity: 0;
+    animation: fadeUp 1s 1.1s var(--transition) forwards;
+  }
+  .btn-primary {
+    font-family: var(--sans);
+    font-size: 10px;
+    font-weight: 300;
+    letter-spacing: 0.25em;
+    text-transform: uppercase;
+    color: var(--ink);
+    background: var(--cream);
+    border: none;
+    padding: 16px 40px;
+    cursor: pointer;
+    text-decoration: none;
+    display: inline-block;
+    transition: all 0.3s;
+  }
+  .btn-primary:hover { background: var(--gold); }
+  .btn-ghost {
+    font-family: var(--sans);
+    font-size: 10px;
+    font-weight: 300;
+    letter-spacing: 0.25em;
+    text-transform: uppercase;
+    color: var(--cream);
+    text-decoration: none;
+    display: flex; align-items: center; gap: 12px;
+    transition: gap 0.3s;
+  }
+  .btn-ghost:hover { gap: 20px; }
+  .btn-ghost::after { content: '→'; font-size: 14px; }
+
+  .hero-scroll {
+    position: absolute; bottom: 40px; right: 64px; z-index: 2;
+    display: flex; flex-direction: column; align-items: center; gap: 8px;
+    opacity: 0; animation: fadeIn 1s 1.5s forwards;
+  }
+  .hero-scroll span {
+    font-size: 9px; letter-spacing: 0.25em; text-transform: uppercase;
+    color: rgba(245,240,232,0.5); writing-mode: vertical-rl; transform: rotate(180deg);
+  }
+  .scroll-line {
+    width: 0.5px; height: 48px;
+    background: rgba(245,240,232,0.3);
+    animation: scrollPulse 2s 2s infinite;
+  }
+
+  /* ─── SECTIONS ───────────────────────────── */
+  section { padding: 120px 64px; }
+  .section-label {
+    font-family: var(--sans);
+    font-size: 9px;
+    font-weight: 300;
+    letter-spacing: 0.3em;
+    text-transform: uppercase;
+    color: var(--warm-gray-light);
+    margin-bottom: 16px;
+  }
+  .section-title {
+    font-family: var(--serif);
+    font-size: clamp(36px, 5vw, 64px);
+    font-weight: 300;
+    line-height: 1.1;
+    letter-spacing: -0.01em;
+    color: var(--ink);
+  }
+  .section-title em { font-style: italic; }
+
+  /* ─── PHILOSOPHY ─────────────────────────── */
+  .philosophy { background: var(--ink); color: var(--cream); }
+  .philosophy-inner {
+    max-width: 1200px; margin: 0 auto;
+    display: grid; grid-template-columns: 1fr 2fr; gap: 80px; align-items: center;
+  }
+  .philosophy-left .section-label { color: rgba(245,240,232,0.3); }
+  .philosophy-left .section-title { color: var(--cream); font-size: clamp(48px, 6vw, 80px); }
+  .philosophy-left .section-title em { color: var(--gold); }
+  .philosophy-right p {
+    font-family: var(--serif);
+    font-size: 22px;
+    font-weight: 300;
+    line-height: 1.8;
+    color: rgba(245,240,232,0.75);
+    margin-bottom: 24px;
+  }
+  .philosophy-right p:last-child { margin-bottom: 0; }
+  .philosophy-right strong { color: var(--cream); font-weight: 400; }
+
+  /* ─── FEATURED WORK ──────────────────────── */
+  .featured-work { background: var(--cream); }
+  .featured-work-inner { max-width: 1200px; margin: 0 auto; }
+  .featured-header {
+    display: flex; justify-content: space-between; align-items: flex-end;
+    margin-bottom: 64px;
+  }
+  .work-grid {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    grid-template-rows: auto;
+    gap: 2px;
+  }
+  .work-card {
+    position: relative; overflow: hidden;
+    cursor: pointer;
+    background: var(--ink-soft);
+  }
+  .work-card:nth-child(1) { grid-column: 1 / 3; aspect-ratio: 16/10; }
+  .work-card:nth-child(2) { aspect-ratio: 3/4; }
+  .work-card:nth-child(3) { aspect-ratio: 3/4; }
+  .work-card:nth-child(4) { aspect-ratio: 3/4; }
+  .work-card:nth-child(5) { grid-column: 2 / 4; aspect-ratio: 16/10; }
+
+  .work-card-img {
+    width: 100%; height: 100%;
+    object-fit: cover;
+    display: block;
+    transition: transform 0.8s var(--transition), filter 0.5s;
+    filter: grayscale(20%);
+  }
+  .work-card-img-placeholder {
+    width: 100%; height: 100%;
+    background: linear-gradient(135deg, #2C2820 0%, #1A1815 50%, #3D3530 100%);
+    position: relative; overflow: hidden;
+  }
+  .work-card-img-placeholder::after {
+    content: attr(data-label);
+    position: absolute; bottom: 24px; left: 24px;
+    font-family: var(--serif);
+    font-size: 18px; font-style: italic;
+    color: rgba(245,240,232,0.4);
+    letter-spacing: 0.05em;
+  }
+  .work-card-overlay {
+    position: absolute; inset: 0;
+    background: linear-gradient(180deg, transparent 40%, rgba(26,24,21,0.85) 100%);
+    opacity: 0;
+    transition: opacity 0.5s;
+    display: flex; flex-direction: column; justify-content: flex-end;
+    padding: 32px;
+  }
+  .work-card:hover .work-card-overlay { opacity: 1; }
+  .work-card:hover .work-card-img { transform: scale(1.05); filter: grayscale(0%); }
+  .work-card-name {
+    font-family: var(--serif);
+    font-size: 22px; font-weight: 300;
+    color: var(--cream);
+    margin-bottom: 4px;
+  }
+  .work-card-location {
+    font-family: var(--sans);
+    font-size: 10px; font-weight: 300;
+    letter-spacing: 0.2em; text-transform: uppercase;
+    color: rgba(245,240,232,0.5);
+  }
+  .view-all-link {
+    font-family: var(--sans);
+    font-size: 10px; font-weight: 300;
+    letter-spacing: 0.2em; text-transform: uppercase;
+    color: var(--ink);
+    text-decoration: none;
+    display: flex; align-items: center; gap: 8px;
+    cursor: pointer;
+    transition: gap 0.3s;
+  }
+  .view-all-link:hover { gap: 16px; }
+  .view-all-link::after { content: '→'; font-size: 13px; }
+
+  /* ─── RECOGNITION ────────────────────────── */
+  .recognition { background: var(--cream-dark); padding: 64px; }
+  .recognition-inner { max-width: 1200px; margin: 0 auto; text-align: center; }
+  .recognition .section-label { text-align: center; margin-bottom: 40px; }
+  .press-strip {
+    display: flex; align-items: center; justify-content: center;
+    gap: 64px; flex-wrap: wrap;
+  }
+  .press-item {
+    font-family: var(--serif);
+    font-size: 16px;
+    font-style: italic;
+    font-weight: 300;
+    color: var(--warm-gray);
+    letter-spacing: 0.05em;
+    transition: color 0.3s;
+  }
+  .press-item:hover { color: var(--ink); }
+  .press-dot { width: 3px; height: 3px; border-radius: 50%; background: var(--warm-gray-light); }
+
+  /* ─── TESTIMONIALS ───────────────────────── */
+  .testimonials { background: var(--cream); }
+  .testimonials-inner { max-width: 900px; margin: 0 auto; }
+  .testimonial-slider { position: relative; overflow: hidden; }
+  .testimonial-track { display: flex; transition: transform 0.7s var(--transition); }
+  .testimonial-slide { min-width: 100%; padding: 48px 0; }
+  .testimonial-quote {
+    font-family: var(--serif);
+    font-size: clamp(20px, 2.5vw, 28px);
+    font-weight: 300;
+    font-style: italic;
+    line-height: 1.7;
+    color: var(--ink);
+    margin-bottom: 40px;
+  }
+  .testimonial-meta { display: flex; align-items: center; gap: 16px; }
+  .testimonial-line { width: 40px; height: 0.5px; background: var(--warm-gray-light); }
+  .testimonial-name {
+    font-family: var(--sans);
+    font-size: 11px; font-weight: 300;
+    letter-spacing: 0.2em; text-transform: uppercase;
+    color: var(--warm-gray);
+  }
+  .testimonial-nav {
+    display: flex; gap: 8px; margin-top: 48px;
+  }
+  .testimonial-dot {
+    width: 20px; height: 0.5px;
+    background: var(--cream-mid);
+    cursor: pointer;
+    transition: all 0.3s; border: none;
+  }
+  .testimonial-dot.active { width: 40px; background: var(--ink); }
+
+  /* ─── FINAL CTA ──────────────────────────── */
+  .final-cta {
+    background: var(--ink); color: var(--cream);
+    display: grid; grid-template-columns: 1fr 1fr;
+    min-height: 60vh; align-items: stretch;
+    padding: 0;
+  }
+  .final-cta-text {
+    padding: 100px 80px;
+    display: flex; flex-direction: column; justify-content: center;
+  }
+  .final-cta-text .section-label { color: rgba(245,240,232,0.3); }
+  .final-cta-text .section-title { color: var(--cream); margin-bottom: 32px; }
+  .final-cta-text p {
+    font-family: var(--serif);
+    font-size: 18px; font-weight: 300;
+    line-height: 1.9;
+    color: rgba(245,240,232,0.65);
+    margin-bottom: 48px;
+  }
+  .final-cta-image {
+    background: linear-gradient(135deg, #2C2820 0%, #1A1815 100%);
+    position: relative; overflow: hidden;
+  }
+  .final-cta-image::after {
+    content: '';
+    position: absolute; inset: 0;
+    background: radial-gradient(ellipse at 40% 60%, rgba(196,169,107,0.2) 0%, transparent 70%);
+  }
+
+  /* ─── ABOUT PAGE ─────────────────────────── */
+  .about-hero {
+    padding-top: calc(var(--nav-height) + 80px);
+    padding-bottom: 80px;
+    background: var(--cream);
+    max-width: 800px; margin: 0 auto;
+    padding-left: 64px; padding-right: 64px;
+  }
+  .about-hero-label {
+    font-family: var(--sans); font-size: 9px;
+    font-weight: 300; letter-spacing: 0.3em; text-transform: uppercase;
+    color: var(--warm-gray-light); margin-bottom: 24px;
+  }
+  .about-hero-title {
+    font-family: var(--serif);
+    font-size: clamp(48px, 7vw, 90px);
+    font-weight: 300; line-height: 1;
+    color: var(--ink); letter-spacing: -0.02em;
+    margin-bottom: 48px;
+  }
+  .about-hero-title em { font-style: italic; color: var(--red-accent); }
+  .about-hero-text {
+    font-family: var(--serif);
+    font-size: 22px; font-weight: 300; line-height: 1.85;
+    color: var(--warm-gray); border-left: 1px solid var(--cream-mid); padding-left: 32px;
+  }
+
+  .about-content { background: var(--cream); padding: 0 64px 120px; }
+  .about-content-inner { max-width: 1200px; margin: 0 auto; }
+
+  .about-split {
+    display: grid; grid-template-columns: 1fr 1fr;
+    gap: 120px; align-items: start; padding: 80px 0;
+    border-top: 0.5px solid var(--cream-mid);
+  }
+  .about-split:first-child { border-top: none; }
+
+  .about-split-title {
+    font-family: var(--serif);
+    font-size: 44px; font-weight: 300; line-height: 1.15;
+    font-style: italic; color: var(--ink);
+    position: sticky; top: 120px;
+  }
+
+  .about-split-body p {
+    font-family: var(--serif);
+    font-size: 19px; font-weight: 300; line-height: 1.85;
+    color: var(--warm-gray); margin-bottom: 28px;
+  }
+  .about-split-body p strong { color: var(--ink); font-weight: 400; }
+  .about-split-body p:last-child { margin-bottom: 0; }
+
+  .about-stat-row {
+    display: flex; gap: 0;
+    border-top: 0.5px solid var(--cream-mid);
+    border-bottom: 0.5px solid var(--cream-mid);
+    margin: 80px 0;
+  }
+  .about-stat {
+    flex: 1; padding: 48px 32px;
+    border-right: 0.5px solid var(--cream-mid);
+    text-align: center;
+  }
+  .about-stat:last-child { border-right: none; }
+  .about-stat-number {
+    font-family: var(--serif);
+    font-size: 72px; font-weight: 300; line-height: 1;
+    color: var(--ink); margin-bottom: 8px;
+  }
+  .about-stat-label {
+    font-family: var(--sans);
+    font-size: 10px; font-weight: 300;
+    letter-spacing: 0.2em; text-transform: uppercase;
+    color: var(--warm-gray-light);
+  }
+
+  /* Founder portrait placeholder */
+  .founder-portrait {
+    aspect-ratio: 3/4;
+    background: linear-gradient(180deg, #2C2820 0%, #1A1815 100%);
+    position: relative; overflow: hidden; margin-bottom: 24px;
+  }
+  .founder-portrait::after {
+    content: 'Grefin Varghese';
+    position: absolute; bottom: 32px; left: 32px;
+    font-family: var(--serif); font-size: 20px; font-style: italic;
+    color: rgba(245,240,232,0.4);
+  }
+  .founder-caption {
+    font-family: var(--sans);
+    font-size: 10px; font-weight: 300; letter-spacing: 0.2em; text-transform: uppercase;
+    color: var(--warm-gray-light);
+  }
+
+  /* ─── WORK PAGE ──────────────────────────── */
+  .work-hero {
+    padding-top: calc(var(--nav-height) + 80px);
+    padding-bottom: 48px;
+    background: var(--cream);
+    padding-left: 64px; padding-right: 64px;
+    max-width: 1200px; margin: 0 auto;
+  }
+  .work-hero-title {
+    font-family: var(--serif);
+    font-size: clamp(56px, 8vw, 110px);
+    font-weight: 300; line-height: 1;
+    color: var(--ink); letter-spacing: -0.02em;
+  }
+  .work-hero-title em { font-style: italic; }
+
+  .work-filter {
+    padding: 32px 64px; max-width: 1200px; margin: 0 auto;
+    display: flex; gap: 0; flex-wrap: wrap;
+    border-top: 0.5px solid var(--cream-mid);
+    border-bottom: 0.5px solid var(--cream-mid);
+  }
+  .filter-btn {
+    font-family: var(--sans); font-size: 10px;
+    font-weight: 300; letter-spacing: 0.2em; text-transform: uppercase;
+    color: var(--warm-gray-light);
+    background: none; border: none; cursor: pointer;
+    padding: 8px 24px; transition: color 0.3s;
+    position: relative;
+  }
+  .filter-btn::after {
+    content: '';
+    position: absolute; bottom: 0; left: 24px; right: 24px;
+    height: 0.5px; background: var(--ink);
+    transform: scaleX(0); transition: transform 0.3s;
+  }
+  .filter-btn.active { color: var(--ink); }
+  .filter-btn.active::after { transform: scaleX(1); }
+  .filter-btn:hover { color: var(--ink); }
+
+  .portfolio-grid {
+    padding: 48px 64px 120px; max-width: 1200px; margin: 0 auto;
+    display: grid; grid-template-columns: repeat(3, 1fr); gap: 2px;
+  }
+  .portfolio-item {
+    position: relative; overflow: hidden; cursor: pointer;
+    background: var(--ink-soft); aspect-ratio: 3/4;
+  }
+  .portfolio-item:nth-child(4n+1) { aspect-ratio: 1/1; }
+  .portfolio-item-img {
+    width: 100%; height: 100%;
+    background: linear-gradient(135deg, #2C2820 0%, #1A1815 50%, #3D3530 100%);
+    transition: transform 0.7s var(--transition);
+  }
+  .portfolio-item:hover .portfolio-item-img { transform: scale(1.06); }
+  .portfolio-item-overlay {
+    position: absolute; inset: 0;
+    background: rgba(26,24,21,0.5);
+    opacity: 0; transition: opacity 0.4s;
+    display: flex; flex-direction: column;
+    justify-content: flex-end; padding: 28px;
+  }
+  .portfolio-item:hover .portfolio-item-overlay { opacity: 1; }
+  .portfolio-item-title {
+    font-family: var(--serif); font-size: 20px;
+    font-weight: 300; color: var(--cream); margin-bottom: 4px;
+  }
+  .portfolio-item-sub {
+    font-family: var(--sans); font-size: 9px;
+    font-weight: 300; letter-spacing: 0.2em; text-transform: uppercase;
+    color: rgba(245,240,232,0.5);
+  }
+
+  /* ─── BLOG PAGE ──────────────────────────── */
+  .blog-hero {
+    padding-top: calc(var(--nav-height) + 80px);
+    padding-bottom: 48px; padding-left: 64px; padding-right: 64px;
+  }
+  .blog-grid {
+    padding: 0 64px 120px;
+    display: grid; grid-template-columns: repeat(3, 1fr); gap: 48px;
+    max-width: 1400px; margin: 0 auto;
+  }
+  .blog-card { cursor: pointer; }
+  .blog-card-image {
+    aspect-ratio: 4/3;
+    background: linear-gradient(135deg, #2C2820 0%, #1A1815 100%);
+    margin-bottom: 24px; overflow: hidden;
+    position: relative;
+  }
+  .blog-card-image img { width: 100%; height: 100%; object-fit: cover; transition: transform 0.6s var(--transition); }
+  .blog-card:hover .blog-card-image img { transform: scale(1.05); }
+  .blog-card-tag {
+    font-family: var(--sans); font-size: 9px;
+    font-weight: 300; letter-spacing: 0.2em; text-transform: uppercase;
+    color: var(--warm-gray-light); margin-bottom: 12px;
+  }
+  .blog-card-title {
+    font-family: var(--serif); font-size: 24px;
+    font-weight: 300; font-style: italic; line-height: 1.4;
+    color: var(--ink); margin-bottom: 12px;
+  }
+  .blog-card-excerpt {
+    font-family: var(--sans); font-size: 13px;
+    font-weight: 300; line-height: 1.8;
+    color: var(--warm-gray);
+  }
+  .blog-card-date {
+    font-family: var(--sans); font-size: 9px;
+    font-weight: 300; letter-spacing: 0.15em;
+    color: var(--warm-gray-light); margin-top: 16px;
+  }
+
+  /* ─── CONTACT PAGE ───────────────────────── */
+  .contact-page {
+    padding-top: var(--nav-height);
+    min-height: 100vh;
+    display: grid; grid-template-columns: 1fr 1.2fr;
+  }
+  .contact-left {
+    background: var(--ink);
+    padding: 80px 64px;
+    display: flex; flex-direction: column; justify-content: space-between;
+    position: sticky; top: 0; height: 100vh;
+  }
+  .contact-left-top .section-label { color: rgba(245,240,232,0.3); margin-bottom: 24px; }
+  .contact-left-title {
+    font-family: var(--serif);
+    font-size: clamp(42px, 5vw, 72px);
+    font-weight: 300; line-height: 1.1;
+    color: var(--cream); margin-bottom: 40px;
+    letter-spacing: -0.01em;
+  }
+  .contact-left-title em { font-style: italic; color: var(--gold); }
+  .contact-left-text {
+    font-family: var(--serif); font-size: 18px;
+    font-weight: 300; line-height: 1.9;
+    color: rgba(245,240,232,0.55); margin-bottom: 48px;
+  }
+  .contact-details { display: flex; flex-direction: column; gap: 20px; }
+  .contact-detail-item {
+    display: flex; flex-direction: column; gap: 4px;
+  }
+  .contact-detail-label {
+    font-family: var(--sans); font-size: 9px;
+    font-weight: 300; letter-spacing: 0.25em; text-transform: uppercase;
+    color: rgba(245,240,232,0.3);
+  }
+  .contact-detail-value {
+    font-family: var(--sans); font-size: 13px;
+    font-weight: 300; color: rgba(245,240,232,0.7);
+    text-decoration: none;
+    transition: color 0.3s;
+  }
+  .contact-detail-value:hover { color: var(--gold); }
+
+  .contact-right {
+    padding: 80px 64px;
+    background: var(--cream);
+  }
+  .contact-form { max-width: 560px; }
+  .form-row { display: grid; grid-template-columns: 1fr 1fr; gap: 24px; }
+  .form-group { margin-bottom: 32px; }
+  .form-label {
+    display: block;
+    font-family: var(--sans); font-size: 9px;
+    font-weight: 300; letter-spacing: 0.25em; text-transform: uppercase;
+    color: var(--warm-gray-light); margin-bottom: 10px;
+  }
+  .form-input, .form-textarea, .form-select {
+    width: 100%; background: transparent;
+    border: none; border-bottom: 0.5px solid var(--cream-mid);
+    padding: 8px 0; font-family: var(--serif);
+    font-size: 17px; font-weight: 300; color: var(--ink);
+    outline: none; transition: border-color 0.3s;
+    -webkit-appearance: none; appearance: none;
+    border-radius: 0;
+  }
+  .form-input::placeholder, .form-textarea::placeholder { color: var(--warm-gray-light); }
+  .form-input:focus, .form-textarea:focus, .form-select:focus { border-bottom-color: var(--ink); }
+  .form-textarea { resize: none; height: 100px; }
+  .form-select { cursor: pointer; background-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='10' height='6'%3E%3Cpath d='M0 0l5 6 5-6z' fill='%236B6459'/%3E%3C/svg%3E"); background-repeat: no-repeat; background-position: right 4px center; }
+  .form-submit {
+    width: 100%;
+    font-family: var(--sans); font-size: 10px;
+    font-weight: 300; letter-spacing: 0.25em; text-transform: uppercase;
+    background: var(--ink); color: var(--cream);
+    border: none; padding: 20px; cursor: pointer;
+    transition: background 0.3s;
+    margin-top: 8px;
+  }
+  .form-submit:hover { background: var(--red-accent); }
+  .form-note {
+    font-family: var(--sans); font-size: 11px;
+    font-weight: 300; color: var(--warm-gray-light);
+    line-height: 1.7; margin-top: 20px;
+    text-align: center;
+  }
+  .success-message {
+    display: none; text-align: center; padding: 64px 0;
+  }
+  .success-message.show { display: block; }
+  .success-icon {
+    font-family: var(--serif); font-size: 64px;
+    color: var(--warm-gray-light); margin-bottom: 24px;
+  }
+  .success-title { font-family: var(--serif); font-size: 36px; font-weight: 300; color: var(--ink); margin-bottom: 16px; }
+  .success-text { font-family: var(--serif); font-size: 18px; font-weight: 300; color: var(--warm-gray); line-height: 1.8; }
+
+  /* ─── FAQ ────────────────────────────────── */
+  .faq { padding: 80px 64px; background: var(--cream-dark); }
+  .faq-inner { max-width: 700px; margin: 0 auto; }
+  .faq-item { border-top: 0.5px solid var(--cream-mid); }
+  .faq-item:last-child { border-bottom: 0.5px solid var(--cream-mid); }
+  .faq-question {
+    width: 100%; background: none; border: none; cursor: pointer;
+    display: flex; justify-content: space-between; align-items: center;
+    padding: 24px 0; text-align: left;
+    font-family: var(--serif); font-size: 19px;
+    font-weight: 300; color: var(--ink);
+  }
+  .faq-toggle {
+    font-size: 20px; transition: transform 0.3s; color: var(--warm-gray-light);
+    flex-shrink: 0; margin-left: 16px;
+  }
+  .faq-item.open .faq-toggle { transform: rotate(45deg); }
+  .faq-answer {
+    max-height: 0; overflow: hidden; transition: max-height 0.4s var(--transition);
+  }
+  .faq-item.open .faq-answer { max-height: 300px; }
+  .faq-answer-inner {
+    padding-bottom: 24px;
+    font-family: var(--sans); font-size: 14px;
+    font-weight: 300; line-height: 1.9;
+    color: var(--warm-gray);
+  }
+
+  /* ─── FOOTER ─────────────────────────────── */
+  footer {
+    background: var(--ink-soft);
+    padding: 64px;
+    display: grid; grid-template-columns: 1fr 1fr 1fr; gap: 40px;
+    align-items: end;
+  }
+  .footer-brand .nav-logo { color: var(--cream); margin-bottom: 16px; display: block; }
+  .footer-brand p {
+    font-family: var(--sans); font-size: 11px;
+    font-weight: 300; line-height: 1.9;
+    color: rgba(245,240,232,0.35); max-width: 280px;
+  }
+  .footer-links-col h4 {
+    font-family: var(--sans); font-size: 9px;
+    font-weight: 300; letter-spacing: 0.25em; text-transform: uppercase;
+    color: rgba(245,240,232,0.3); margin-bottom: 20px;
+  }
+  .footer-links-col ul { list-style: none; display: flex; flex-direction: column; gap: 12px; }
+  .footer-links-col a {
+    font-family: var(--sans); font-size: 12px;
+    font-weight: 300; color: rgba(245,240,232,0.5);
+    text-decoration: none; letter-spacing: 0.05em;
+    transition: color 0.3s;
+  }
+  .footer-links-col a:hover { color: var(--gold); }
+  .footer-bottom {
+    background: var(--ink);
+    padding: 24px 64px;
+    display: flex; justify-content: space-between; align-items: center;
+  }
+  .footer-copyright {
+    font-family: var(--sans); font-size: 10px;
+    font-weight: 300; letter-spacing: 0.1em;
+    color: rgba(245,240,232,0.25);
+  }
+  .footer-legal {
+    font-family: var(--sans); font-size: 10px;
+    font-weight: 300; color: rgba(245,240,232,0.25);
+    max-width: 500px; text-align: right; line-height: 1.6;
+  }
+
+  /* ─── ANIMATIONS ─────────────────────────── */
+  @keyframes fadeUp {
+    to { opacity: 1; transform: translateY(0); }
+  }
+  @keyframes fadeIn {
+    to { opacity: 1; }
+  }
+  @keyframes scrollPulse {
+    0%, 100% { opacity: 0.3; }
+    50% { opacity: 1; }
+  }
+
+  .reveal {
+    opacity: 0; transform: translateY(40px);
+    transition: opacity 0.9s var(--transition), transform 0.9s var(--transition);
+  }
+  .reveal.visible { opacity: 1; transform: translateY(0); }
+  .reveal-delay-1 { transition-delay: 0.15s; }
+  .reveal-delay-2 { transition-delay: 0.3s; }
+  .reveal-delay-3 { transition-delay: 0.45s; }
+
+  /* ─── PAGE TRANSITIONS ───────────────────── */
+  .page-transition {
+    position: fixed; inset: 0; z-index: 200;
+    background: var(--ink); pointer-events: none;
+    transform: translateY(100%);
+    transition: transform 0.5s cubic-bezier(0.76, 0, 0.24, 1);
+  }
+  .page-transition.entering { transform: translateY(0); }
+  .page-transition.exiting { transform: translateY(-100%); }
+
+  /* ─── RESPONSIVE ─────────────────────────── */
+  @media (max-width: 960px) {
+    nav { padding: 0 32px; }
+    .nav-links, .nav-cta { display: none; }
+    .hamburger { display: flex; }
+    section { padding: 80px 32px; }
+    .hero-content { padding: 0 32px 60px; }
+    .philosophy-inner { grid-template-columns: 1fr; gap: 48px; }
+    .work-grid { grid-template-columns: 1fr 1fr; }
+    .work-card:nth-child(1) { grid-column: 1 / 3; }
+    .work-card:nth-child(5) { grid-column: 1 / 3; }
+    .about-hero { padding: 120px 32px 80px; }
+    .about-split { grid-template-columns: 1fr; gap: 40px; }
+    .about-split-title { font-size: 36px; position: static; }
+    .about-stat-row { flex-wrap: wrap; }
+    .about-stat { min-width: 50%; }
+    .portfolio-grid { grid-template-columns: 1fr 1fr; padding: 0 32px 80px; }
+    .blog-grid { grid-template-columns: 1fr 1fr; padding: 0 32px 80px; }
+    .contact-page { grid-template-columns: 1fr; }
+    .contact-left { position: static; height: auto; }
+    .contact-right { padding: 64px 32px; }
+    .final-cta { grid-template-columns: 1fr; }
+    .final-cta-image { min-height: 40vh; }
+    footer { grid-template-columns: 1fr; gap: 48px; padding: 48px 32px; }
+    .footer-bottom { flex-direction: column; gap: 12px; text-align: center; padding: 24px 32px; }
+    .footer-legal { text-align: center; }
+    .work-hero, .work-filter, .portfolio-grid { max-width: 100%; }
+  }
+
+  @media (max-width: 640px) {
+    .work-grid, .portfolio-grid { grid-template-columns: 1fr; }
+    .work-card:nth-child(1), .work-card:nth-child(5) { grid-column: 1; }
+    .blog-grid { grid-template-columns: 1fr; }
+    .form-row { grid-template-columns: 1fr; }
+    .hero-title { font-size: 56px; }
+    .press-strip { gap: 32px; }
+    .about-stat-row { flex-direction: column; }
+    .about-stat { border-right: none; border-bottom: 0.5px solid var(--cream-mid); }
+  }
+</style>
+</head>
+<body>
+
+<!-- Page Transition -->
+<div class="page-transition" id="transition"></div>
+
+<!-- Navigation -->
+<nav id="nav">
+  <a href="#" class="nav-logo" onclick="navigate('home')">
+    <span>Everything</span>
+    Unscripted
+  </a>
+  <ul class="nav-links">
+    <li><a href="#" onclick="navigate('home'); return false;" class="nav-link" data-page="home">Home</a></li>
+    <li><a href="#" onclick="navigate('about'); return false;" class="nav-link" data-page="about">About</a></li>
+    <li><a href="#" onclick="navigate('work'); return false;" class="nav-link" data-page="work">The Work</a></li>
+    <li><a href="#" onclick="navigate('stories'); return false;" class="nav-link" data-page="stories">Stories</a></li>
+  </ul>
+  <a href="#" class="nav-cta" onclick="navigate('contact'); return false;">Begin Here</a>
+  <button class="hamburger" id="hamburger" onclick="toggleMenu()" aria-label="Menu">
+    <span></span><span></span><span></span>
+  </button>
+</nav>
+
+<!-- Mobile Menu -->
+<div class="mobile-menu" id="mobileMenu">
+  <a href="#" onclick="navigate('home'); toggleMenu(); return false;">Home</a>
+  <a href="#" onclick="navigate('about'); toggleMenu(); return false;">About</a>
+  <a href="#" onclick="navigate('work'); toggleMenu(); return false;">The Work</a>
+  <a href="#" onclick="navigate('stories'); toggleMenu(); return false;">Stories</a>
+  <a href="#" onclick="navigate('contact'); toggleMenu(); return false;">Begin Here</a>
+</div>
+
+<!-- ═══════════════════════════════ HOME PAGE ═══════════════════════════════ -->
+<div class="page active" id="page-home">
+
+  <section class="hero">
+    <div class="hero-image-placeholder"></div>
+    <div class="hero-bg"></div>
+    <div class="hero-content">
+      <p class="hero-eyebrow">Documentary Wedding Photography · India & Beyond</p>
+      <h1 class="hero-title">Every<em>thing</em><br>Unscripted</h1>
+      <p class="hero-sub">We chronicle weddings as they unfold — ritual, emotion, memory, and unguarded truth.</p>
+      <div class="hero-actions">
+        <a href="#" class="btn-primary" onclick="navigate('work'); return false;">View Our Work</a>
+        <a href="#" class="btn-ghost" onclick="navigate('about'); return false;">Our story</a>
+      </div>
+    </div>
+    <div class="hero-scroll">
+      <span>Scroll</span>
+      <div class="scroll-line"></div>
+    </div>
+  </section>
+
+  <!-- Philosophy -->
+  <section class="philosophy">
+    <div class="philosophy-inner">
+      <div class="philosophy-left">
+        <p class="section-label reveal">The belief</p>
+        <h2 class="section-title reveal reveal-delay-1">We don't<br>stage.<br><em>We witness.</em></h2>
+      </div>
+      <div class="philosophy-right">
+        <p class="reveal reveal-delay-1">Weddings are living stories — shaped by lineage, faith, style, and the beautiful chaos of family converging. Love doesn't live in the poses. It lives in the <strong>chaos</strong>.</p>
+        <p class="reveal reveal-delay-2">It's in the moments people don't prepare for: when a bride quietly resists an old ritual, or that split-second during the sindoor where eyes lock, or waiting for the Pandit to say — <em>"You may Kiss the Bride."</em> Most people miss them. We don't.</p>
+        <p class="reveal reveal-delay-3">Our work is documentary craft rooted in fashion intelligence, cultural respect, and eight years of experience across <strong>500+ weddings</strong> in India and beyond. We capture what's real. What's fleeting. What's unscripted.</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- Featured Work -->
+  <section class="featured-work">
+    <div class="featured-work-inner">
+      <div class="featured-header reveal">
+        <div>
+          <p class="section-label">Selected stories</p>
+          <h2 class="section-title">The <em>Work</em></h2>
+        </div>
+        <a href="#" class="view-all-link" onclick="navigate('work'); return false;">Explore all</a>
+      </div>
+      <div class="work-grid reveal">
+        <div class="work-card" onclick="navigate('work')">
+          <div class="work-card-img-placeholder" data-label="Eshana & Nirav · Goa"></div>
+          <div class="work-card-overlay">
+            <p class="work-card-name">Eshana & Nirav</p>
+            <p class="work-card-location">Goa · Beach Wedding</p>
+          </div>
+        </div>
+        <div class="work-card" onclick="navigate('work')">
+          <div class="work-card-img-placeholder" data-label="Aneesha & Saharsh · Mussoorie"></div>
+          <div class="work-card-overlay">
+            <p class="work-card-name">Aneesha & Saharsh</p>
+            <p class="work-card-location">Mussoorie · Mountain Wedding</p>
+          </div>
+        </div>
+        <div class="work-card" onclick="navigate('work')">
+          <div class="work-card-img-placeholder" data-label="Jhanvi & Sahil · Dubai"></div>
+          <div class="work-card-overlay">
+            <p class="work-card-name">Jhanvi & Sahil</p>
+            <p class="work-card-location">Dubai · Destination Wedding</p>
+          </div>
+        </div>
+        <div class="work-card" onclick="navigate('work')">
+          <div class="work-card-img-placeholder" data-label="Priya & Arjun · Rajasthan"></div>
+          <div class="work-card-overlay">
+            <p class="work-card-name">Priya & Arjun</p>
+            <p class="work-card-location">Jodhpur · Heritage Wedding</p>
+          </div>
+        </div>
+        <div class="work-card" onclick="navigate('work')">
+          <div class="work-card-img-placeholder" data-label="Riya & Varun · Hyderabad"></div>
+          <div class="work-card-overlay">
+            <p class="work-card-name">Riya & Varun</p>
+            <p class="work-card-location">Hyderabad · Contemporary Wedding</p>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Recognition -->
+  <div class="recognition">
+    <div class="recognition-inner">
+      <p class="section-label">As seen in</p>
+      <div class="press-strip">
+        <span class="press-item">Vogue</span>
+        <div class="press-dot"></div>
+        <span class="press-item">Brides of Sabyasachi</span>
+        <div class="press-dot"></div>
+        <span class="press-item">Brides of Manish Malhotra</span>
+        <div class="press-dot"></div>
+        <span class="press-item">WedMeGood</span>
+        <div class="press-dot"></div>
+        <span class="press-item">WeddingSutra</span>
+      </div>
+    </div>
+  </div>
+
+  <!-- Testimonials -->
+  <section class="testimonials">
+    <div class="testimonials-inner">
+      <p class="section-label reveal">What they felt</p>
+      <div class="testimonial-slider reveal reveal-delay-1">
+        <div class="testimonial-track" id="testimonialTrack">
+          <div class="testimonial-slide">
+            <p class="testimonial-quote">"It was a big wedding. So much happening all the time. But somehow, Grefin still managed to notice the small things. The first look. Walking down the aisle and catching my parents trying not to cry. Those are the moments that stayed with us. When we saw the photos, it didn't feel dramatic or overdone. It just felt like our day."</p>
+            <div class="testimonial-meta">
+              <div class="testimonial-line"></div>
+              <span class="testimonial-name">Eshana & Nirav · Goa</span>
+            </div>
+          </div>
+          <div class="testimonial-slide">
+            <p class="testimonial-quote">"We're not very comfortable in front of the camera, so that was something we were honestly nervous about. But with Grefin, it never felt awkward. He has a calm way about him — became family by the end of the wedding. Our wedding was big, but the photos feel quiet and personal. They feel natural — like how it actually felt to be there."</p>
+            <div class="testimonial-meta">
+              <div class="testimonial-line"></div>
+              <span class="testimonial-name">Aneesha & Saharsh · Mussoorie</span>
+            </div>
+          </div>
+          <div class="testimonial-slide">
+            <p class="testimonial-quote">"Dubai was high energy and glamorous, but walking down the aisle with my mum is what I'll always remember. I didn't even realise how emotional it was until I saw the photos. We never felt awkward or directed too much — which helped because we're not great at posing. Everything felt natural, and that made all the difference."</p>
+            <div class="testimonial-meta">
+              <div class="testimonial-line"></div>
+              <span class="testimonial-name">Jhanvi & Sahil · Dubai</span>
+            </div>
+          </div>
+        </div>
+      </div>
+      <div class="testimonial-nav" id="testimonialNav">
+        <button class="testimonial-dot active" onclick="goToSlide(0)"></button>
+        <button class="testimonial-dot" onclick="goToSlide(1)"></button>
+        <button class="testimonial-dot" onclick="goToSlide(2)"></button>
+      </div>
+    </div>
+  </section>
+
+  <!-- Final CTA -->
+  <div class="final-cta">
+    <div class="final-cta-text">
+      <p class="section-label reveal">Start a conversation</p>
+      <h2 class="section-title reveal reveal-delay-1">Let's tell<br><em>your story.</em></h2>
+      <p class="reveal reveal-delay-2">Every wedding is a convergence of histories, rituals, and unscripted moments. We work with a limited number of weddings each year. We'd be honoured to chronicle yours.</p>
+      <a href="#" class="btn-primary reveal reveal-delay-3" style="background:var(--cream); color:var(--ink);" onclick="navigate('contact'); return false;">Begin Here</a>
+    </div>
+    <div class="final-cta-image"></div>
+  </div>
+
+  <!-- Footer -->
+  <footer>
+    <div class="footer-brand">
+      <a class="nav-logo" href="#" onclick="navigate('home'); return false;">
+        <span>Everything</span>Unscripted
+      </a>
+      <p>Documentary wedding photography and visual storytelling by Grefin Varghese. Based in Hyderabad, available worldwide.</p>
+    </div>
+    <div class="footer-links-col">
+      <h4>Navigate</h4>
+      <ul>
+        <li><a href="#" onclick="navigate('home'); return false;">Home</a></li>
+        <li><a href="#" onclick="navigate('about'); return false;">About</a></li>
+        <li><a href="#" onclick="navigate('work'); return false;">The Work</a></li>
+        <li><a href="#" onclick="navigate('stories'); return false;">Stories</a></li>
+        <li><a href="#" onclick="navigate('contact'); return false;">Begin Here</a></li>
+      </ul>
+    </div>
+    <div class="footer-links-col">
+      <h4>Connect</h4>
+      <ul>
+        <li><a href="https://www.instagram.com/everything.unscripted" target="_blank">Instagram</a></li>
+        <li><a href="mailto:hello@everythingunscripted.com">hello@everythingunscripted.com</a></li>
+        <li><a href="#">Privacy Policy</a></li>
+      </ul>
+    </div>
+  </footer>
+  <div class="footer-bottom">
+    <p class="footer-copyright">© 2025 Everything Unscripted. All rights reserved.</p>
+    <p class="footer-legal">All photographs and content are protected by copyright. Shared for private viewing and portfolio purposes only. Unauthorised reproduction, distribution, or commercial use strictly prohibited. For permissions: legal@everythingunscripted.com</p>
+  </div>
+</div>
+
+<!-- ═══════════════════════════════ ABOUT PAGE ═══════════════════════════════ -->
+<div class="page" id="page-about">
+  <div class="about-hero">
+    <p class="about-hero-label">The person behind the lens</p>
+    <h1 class="about-hero-title">This is not<br>a biography.<br><em>It's a belief system.</em></h1>
+    <p class="about-hero-text">For eight years and 500+ weddings, one conviction has remained constant: weddings are not performances. They are living documents of love, lineage, and the infinite ways families choose to celebrate what matters.</p>
+  </div>
+
+  <div class="about-stat-row">
+    <div class="about-stat reveal">
+      <div class="about-stat-number">500+</div>
+      <p class="about-stat-label">Weddings Witnessed</p>
+    </div>
+    <div class="about-stat reveal reveal-delay-1">
+      <div class="about-stat-number">8</div>
+      <p class="about-stat-label">Years of Experience</p>
+    </div>
+    <div class="about-stat reveal reveal-delay-2">
+      <div class="about-stat-number">5</div>
+      <p class="about-stat-label">Publications Featured</p>
+    </div>
+    <div class="about-stat reveal reveal-delay-3">
+      <div class="about-stat-number">∞</div>
+      <p class="about-stat-label">Moments Not Staged</p>
+    </div>
+  </div>
+
+  <div class="about-content">
+    <div class="about-content-inner">
+      <div class="about-split">
+        <div class="about-split-title reveal">The beginning.</div>
+        <div class="about-split-body">
+          <p class="reveal">Trained in <strong>Fashion Management at NIFT</strong>, Grefin came to wedding photography not through technical obsession, but through a fascination with how people dress, move, and construct meaning through ritual.</p>
+          <p class="reveal reveal-delay-1">His time directing projects at <strong>ShutterDown</strong> and working with <strong>Epic Stories</strong> shaped a practical, on-ground approach — handling high-pressure timelines while staying focused on capturing moments as they naturally unfold.</p>
+          <p class="reveal reveal-delay-2">What began as a curiosity about the visual language of weddings became something deeper: an understanding that the most meaningful photographs happen when the photographer disappears into the day.</p>
+        </div>
+      </div>
+
+      <div class="about-split">
+        <div class="about-split-title reveal"><em>The approach.</em></div>
+        <div class="about-split-body">
+          <div class="founder-portrait reveal"></div>
+          <p class="founder-caption reveal reveal-delay-1">Grefin Varghese · Founder, Everything Unscripted</p>
+        </div>
+      </div>
+
+      <div class="about-split">
+        <div class="about-split-title reveal">The method.</div>
+        <div class="about-split-body">
+          <p class="reveal">Every wedding has its own rhythm — the scale, the number of events, the way the day naturally unfolds. We don't approach weddings with a fixed structure.</p>
+          <p class="reveal reveal-delay-1">We begin with a <strong>conversation</strong> to understand your wedding and what matters most to you. Based on that, we shape the team, coverage, and deliverables to fit your celebration.</p>
+          <p class="reveal reveal-delay-2">Once everything is aligned, we take a largely documentary approach — observing, anticipating, and capturing moments as they happen, <strong>without interrupting the flow of the day.</strong></p>
+          <p class="reveal reveal-delay-3" style="font-family:var(--serif); font-size:14px; font-style:italic; color:var(--warm-gray-light); letter-spacing:0.08em; margin-top:40px;">Conversation → Confirmation → Planning → Wedding Days → Post-Production → Delivery</p>
+        </div>
+      </div>
+
+      <div class="about-split">
+        <div class="about-split-title reveal">The <em>recognition.</em></div>
+        <div class="about-split-body">
+          <p class="reveal">Work featured in <strong>Vogue, Brides of Sabyasachi, Brides of Manish Malhotra, WedMeGood,</strong> and <strong>WeddingSutra</strong> — not because we chase recognition, but because we chase moments.</p>
+          <p class="reveal reveal-delay-1">Currently pursuing a <strong>Master's in Fashion Management at NIFT Hyderabad</strong>, graduating summer 2027. The commitment to learning and craft continues.</p>
+          <p class="reveal reveal-delay-2">If you're looking for someone who will orchestrate your wedding into a styled production, we're not right for you. But if you want someone who will disappear into your day and return with a visual archive of everything that mattered — let's talk.</p>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <footer>
+    <div class="footer-brand">
+      <a class="nav-logo" href="#" onclick="navigate('home'); return false;"><span>Everything</span>Unscripted</a>
+      <p>Documentary wedding photography and visual storytelling by Grefin Varghese. Based in Hyderabad, available worldwide.</p>
+    </div>
+    <div class="footer-links-col">
+      <h4>Navigate</h4>
+      <ul>
+        <li><a href="#" onclick="navigate('home'); return false;">Home</a></li>
+        <li><a href="#" onclick="navigate('work'); return false;">The Work</a></li>
+        <li><a href="#" onclick="navigate('contact'); return false;">Begin Here</a></li>
+      </ul>
+    </div>
+    <div class="footer-links-col">
+      <h4>Connect</h4>
+      <ul>
+        <li><a href="https://www.instagram.com/everything.unscripted" target="_blank">Instagram</a></li>
+        <li><a href="mailto:hello@everythingunscripted.com">hello@everythingunscripted.com</a></li>
+      </ul>
+    </div>
+  </footer>
+  <div class="footer-bottom">
+    <p class="footer-copyright">© 2025 Everything Unscripted. All rights reserved.</p>
+    <p class="footer-legal">All photographs and content are protected by copyright law. Unauthorised reproduction strictly prohibited.</p>
+  </div>
+</div>
+
+<!-- ═══════════════════════════════ WORK PAGE ═══════════════════════════════ -->
+<div class="page" id="page-work">
+  <div style="padding-top:var(--nav-height);">
+    <div class="work-hero">
+      <p class="section-label">500+ weddings. Every one, a first.</p>
+      <h1 class="work-hero-title">The<br><em>Work</em></h1>
+    </div>
+    <div class="work-filter">
+      <button class="filter-btn active" onclick="filterWork(this, 'all')">All</button>
+      <button class="filter-btn" onclick="filterWork(this, 'hindu')">Hindu</button>
+      <button class="filter-btn" onclick="filterWork(this, 'christian')">Christian</button>
+      <button class="filter-btn" onclick="filterWork(this, 'sikh')">Sikh</button>
+      <button class="filter-btn" onclick="filterWork(this, 'muslim')">Muslim</button>
+      <button class="filter-btn" onclick="filterWork(this, 'destination')">Destination</button>
+    </div>
+    <div class="portfolio-grid" id="portfolioGrid">
+      <div class="portfolio-item" data-category="hindu destination">
+        <div class="portfolio-item-img" style="background:linear-gradient(160deg,#2C2820,#1A1815,#3D3530);"></div>
+        <div class="portfolio-item-overlay">
+          <p class="portfolio-item-title">Eshana & Nirav</p>
+          <p class="portfolio-item-sub">Goa · Hindu</p>
+        </div>
+      </div>
+      <div class="portfolio-item" data-category="hindu">
+        <div class="portfolio-item-img" style="background:linear-gradient(200deg,#1A1815,#3D3530,#2C2820);"></div>
+        <div class="portfolio-item-overlay">
+          <p class="portfolio-item-title">Aneesha & Saharsh</p>
+          <p class="portfolio-item-sub">Mussoorie · Hindu</p>
+        </div>
+      </div>
+      <div class="portfolio-item" data-category="destination">
+        <div class="portfolio-item-img" style="background:linear-gradient(120deg,#3D3530,#2C2820,#1A1815);"></div>
+        <div class="portfolio-item-overlay">
+          <p class="portfolio-item-title">Jhanvi & Sahil</p>
+          <p class="portfolio-item-sub">Dubai · Destination</p>
+        </div>
+      </div>
+      <div class="portfolio-item" data-category="sikh">
+        <div class="portfolio-item-img" style="background:linear-gradient(170deg,#1A1815,#2C2820,#3D3530);"></div>
+        <div class="portfolio-item-overlay">
+          <p class="portfolio-item-title">Gurpreet & Manveer</p>
+          <p class="portfolio-item-sub">Chandigarh · Sikh</p>
+        </div>
+      </div>
+      <div class="portfolio-item" data-category="hindu">
+        <div class="portfolio-item-img" style="background:linear-gradient(220deg,#2C2820,#3D3530,#1A1815);"></div>
+        <div class="portfolio-item-overlay">
+          <p class="portfolio-item-title">Priya & Arjun</p>
+          <p class="portfolio-item-sub">Jodhpur · Hindu</p>
+        </div>
+      </div>
+      <div class="portfolio-item" data-category="christian destination">
+        <div class="portfolio-item-img" style="background:linear-gradient(140deg,#3D3530,#1A1815,#2C2820);"></div>
+        <div class="portfolio-item-overlay">
+          <p class="portfolio-item-title">Sofia & Michael</p>
+          <p class="portfolio-item-sub">Goa · Christian</p>
+        </div>
+      </div>
+      <div class="portfolio-item" data-category="muslim">
+        <div class="portfolio-item-img" style="background:linear-gradient(180deg,#2C2820,#1A1815,#3D3530);"></div>
+        <div class="portfolio-item-overlay">
+          <p class="portfolio-item-title">Nadia & Faisal</p>
+          <p class="portfolio-item-sub">Hyderabad · Muslim</p>
+        </div>
+      </div>
+      <div class="portfolio-item" data-category="hindu destination">
+        <div class="portfolio-item-img" style="background:linear-gradient(190deg,#1A1815,#3D3530,#2C2820);"></div>
+        <div class="portfolio-item-overlay">
+          <p class="portfolio-item-title">Meera & Rohit</p>
+          <p class="portfolio-item-sub">Udaipur · Hindu</p>
+        </div>
+      </div>
+      <div class="portfolio-item" data-category="christian">
+        <div class="portfolio-item-img" style="background:linear-gradient(210deg,#3D3530,#2C2820,#1A1815);"></div>
+        <div class="portfolio-item-overlay">
+          <p class="portfolio-item-title">Clara & James</p>
+          <p class="portfolio-item-sub">Bangalore · Christian</p>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <footer>
+    <div class="footer-brand">
+      <a class="nav-logo" href="#" onclick="navigate('home'); return false;"><span>Everything</span>Unscripted</a>
+      <p>Documentary wedding photography. Based in Hyderabad, available worldwide.</p>
+    </div>
+    <div class="footer-links-col"><h4>Navigate</h4><ul>
+      <li><a href="#" onclick="navigate('home'); return false;">Home</a></li>
+      <li><a href="#" onclick="navigate('about'); return false;">About</a></li>
+      <li><a href="#" onclick="navigate('contact'); return false;">Begin Here</a></li>
+    </ul></div>
+    <div class="footer-links-col"><h4>Connect</h4><ul>
+      <li><a href="https://www.instagram.com/everything.unscripted" target="_blank">Instagram</a></li>
+      <li><a href="mailto:hello@everythingunscripted.com">hello@everythingunscripted.com</a></li>
+    </ul></div>
+  </footer>
+  <div class="footer-bottom">
+    <p class="footer-copyright">© 2025 Everything Unscripted. All rights reserved.</p>
+    <p class="footer-legal">All photographs protected by copyright. Unauthorised reproduction strictly prohibited.</p>
+  </div>
+</div>
+
+<!-- ═══════════════════════════════ STORIES PAGE ═══════════════════════════════ -->
+<div class="page" id="page-stories">
+  <div style="padding-top:var(--nav-height);">
+    <div class="blog-hero" style="padding-bottom:64px;">
+      <p class="section-label">Observations, stories, and craft</p>
+      <h1 class="section-title" style="font-size:clamp(56px,8vw,100px); line-height:1; letter-spacing:-0.02em;">The<br><em>Stories</em></h1>
+    </div>
+    <div class="blog-grid">
+      <div class="blog-card reveal" onclick="navigate('contact')">
+        <div class="blog-card-image" style="background:linear-gradient(135deg,#2C2820,#1A1815);"></div>
+        <p class="blog-card-tag">Documentary · Craft</p>
+        <h3 class="blog-card-title">"Why I Don't Pose Couples: A Case for Documentary Truth"</h3>
+        <p class="blog-card-excerpt">The moment you tell someone to hold a pose, you lose the very thing you're trying to capture. This is why we observe instead of orchestrate.</p>
+        <p class="blog-card-date">March 2025</p>
+      </div>
+      <div class="blog-card reveal reveal-delay-1" onclick="navigate('contact')">
+        <div class="blog-card-image" style="background:linear-gradient(135deg,#1A1815,#3D3530);"></div>
+        <p class="blog-card-tag">Weddings & Culture</p>
+        <h3 class="blog-card-title">"The Visual Language of South Indian Temple Weddings"</h3>
+        <p class="blog-card-excerpt">Each ceremony carries its own grammar — light, colour, ritual, gesture. Learning to read it before you shoot it changes everything.</p>
+        <p class="blog-card-date">February 2025</p>
+      </div>
+      <div class="blog-card reveal reveal-delay-2" onclick="navigate('contact')">
+        <div class="blog-card-image" style="background:linear-gradient(135deg,#3D3530,#2C2820);"></div>
+        <p class="blog-card-tag">Fashion & Ritual</p>
+        <h3 class="blog-card-title">"Fashion as Memory: What Brides Wear and Why It Matters"</h3>
+        <p class="blog-card-excerpt">A lehenga isn't just fabric. It's a statement of heritage, taste, and identity. Photographing it well means understanding what it means.</p>
+        <p class="blog-card-date">January 2025</p>
+      </div>
+      <div class="blog-card reveal" onclick="navigate('contact')">
+        <div class="blog-card-image" style="background:linear-gradient(135deg,#2C2820,#3D3530);"></div>
+        <p class="blog-card-tag">Behind the Lens</p>
+        <h3 class="blog-card-title">"500 Weddings, One Conviction"</h3>
+        <p class="blog-card-excerpt">After five hundred weddings, what I know for certain is this: love lives in the chaos. Not the choreography.</p>
+        <p class="blog-card-date">December 2024</p>
+      </div>
+      <div class="blog-card reveal reveal-delay-1" onclick="navigate('contact')">
+        <div class="blog-card-image" style="background:linear-gradient(135deg,#1A1815,#2C2820);"></div>
+        <p class="blog-card-tag">Weddings & Culture</p>
+        <h3 class="blog-card-title">"The Quiet Moments Nobody Photographs"</h3>
+        <p class="blog-card-excerpt">Before the baraat. After the vidai. The in-between spaces that carry the most emotional weight — and go completely undocumented.</p>
+        <p class="blog-card-date">November 2024</p>
+      </div>
+      <div class="blog-card reveal reveal-delay-2" onclick="navigate('contact')">
+        <div class="blog-card-image" style="background:linear-gradient(135deg,#3D3530,#1A1815);"></div>
+        <p class="blog-card-tag">Behind the Lens</p>
+        <h3 class="blog-card-title">"On Crying at Weddings: A Photographer's Confession"</h3>
+        <p class="blog-card-excerpt">We never stop watching. But sometimes — just sometimes — something happens that makes you feel it before you frame it.</p>
+        <p class="blog-card-date">October 2024</p>
+      </div>
+    </div>
+  </div>
+
+  <footer>
+    <div class="footer-brand">
+      <a class="nav-logo" href="#" onclick="navigate('home'); return false;"><span>Everything</span>Unscripted</a>
+      <p>Documentary wedding photography. Based in Hyderabad, available worldwide.</p>
+    </div>
+    <div class="footer-links-col"><h4>Navigate</h4><ul>
+      <li><a href="#" onclick="navigate('home'); return false;">Home</a></li>
+      <li><a href="#" onclick="navigate('work'); return false;">The Work</a></li>
+      <li><a href="#" onclick="navigate('contact'); return false;">Begin Here</a></li>
+    </ul></div>
+    <div class="footer-links-col"><h4>Connect</h4><ul>
+      <li><a href="https://www.instagram.com/everything.unscripted" target="_blank">Instagram</a></li>
+      <li><a href="mailto:hello@everythingunscripted.com">hello@everythingunscripted.com</a></li>
+    </ul></div>
+  </footer>
+  <div class="footer-bottom">
+    <p class="footer-copyright">© 2025 Everything Unscripted. All rights reserved.</p>
+    <p class="footer-legal">All content protected by copyright. Unauthorised reproduction strictly prohibited.</p>
+  </div>
+</div>
+
+<!-- ═══════════════════════════════ CONTACT PAGE ═══════════════════════════════ -->
+<div class="page" id="page-contact">
+  <div class="contact-page">
+    <div class="contact-left">
+      <div class="contact-left-top">
+        <p class="section-label">Let's begin</p>
+        <h1 class="contact-left-title">Start a<br><em>conversation.</em></h1>
+        <p class="contact-left-text">We work with a limited number of weddings each year to ensure every couple receives our full creative attention. If your wedding values documentary truth over staged perfection — we'd love to hear from you.</p>
+        <div class="contact-details">
+          <div class="contact-detail-item">
+            <span class="contact-detail-label">Email</span>
+            <a class="contact-detail-value" href="mailto:hello@everythingunscripted.com">hello@everythingunscripted.com</a>
+          </div>
+          <div class="contact-detail-item">
+            <span class="contact-detail-label">Instagram</span>
+            <a class="contact-detail-value" href="https://www.instagram.com/everything.unscripted" target="_blank">@everything.unscripted</a>
+          </div>
+          <div class="contact-detail-item">
+            <span class="contact-detail-label">Based in</span>
+            <span class="contact-detail-value">Hyderabad, India · Available Worldwide</span>
+          </div>
+        </div>
+      </div>
+      <p style="font-family:var(--sans);font-size:9px;font-weight:300;letter-spacing:0.12em;color:rgba(245,240,232,0.2);line-height:1.8;">We respond to all enquiries within 48 hours.</p>
+    </div>
+
+    <div class="contact-right">
+      <div class="contact-form" id="contactFormWrapper">
+        <p style="font-family:var(--serif);font-size:22px;font-weight:300;color:var(--ink);margin-bottom:48px;">Tell us about your wedding</p>
+
+        <form id="contactForm" onsubmit="submitForm(event)">
+          <div class="form-row">
+            <div class="form-group">
+              <label class="form-label">Your Names *</label>
+              <input type="text" class="form-input" placeholder="Both names" required>
+            </div>
+            <div class="form-group">
+              <label class="form-label">Wedding Date *</label>
+              <input type="date" class="form-input" required>
+            </div>
+          </div>
+          <div class="form-row">
+            <div class="form-group">
+              <label class="form-label">Email Address *</label>
+              <input type="email" class="form-input" placeholder="your@email.com" required>
+            </div>
+            <div class="form-group">
+              <label class="form-label">Phone *</label>
+              <input type="tel" class="form-input" placeholder="+91">
+            </div>
+          </div>
+          <div class="form-group">
+            <label class="form-label">Venue / City *</label>
+            <input type="text" class="form-input" placeholder="Where is your wedding?" required>
+          </div>
+          <div class="form-row">
+            <div class="form-group">
+              <label class="form-label">Budget Range</label>
+              <select class="form-select">
+                <option value="">Prefer not to say</option>
+                <option>₹3 – 5 Lakhs</option>
+                <option>₹5 – 8 Lakhs</option>
+                <option>₹8 Lakhs+</option>
+              </select>
+            </div>
+            <div class="form-group">
+              <label class="form-label">How did you hear about us?</label>
+              <select class="form-select">
+                <option value="">Select one</option>
+                <option>Instagram</option>
+                <option>Referral</option>
+                <option>Vogue / Publication</option>
+                <option>WedMeGood</option>
+                <option>Google</option>
+                <option>Other</option>
+              </select>
+            </div>
+          </div>
+          <div class="form-group">
+            <label class="form-label">Tell us about your wedding *</label>
+            <textarea class="form-textarea" placeholder="Share anything you'd like — your story, cultural traditions, vision, or what drew you to our work." required></textarea>
+          </div>
+          <button type="submit" class="form-submit">Send Enquiry →</button>
+          <p class="form-note">By submitting, you consent to us contacting you regarding your enquiry. Your information is never shared or sold. View our <a href="#" style="color:var(--warm-gray);">Privacy Policy</a>.</p>
+        </form>
+
+        <div class="success-message" id="successMessage">
+          <div class="success-icon">✦</div>
+          <h2 class="success-title">Thank you.</h2>
+          <p class="success-text">We've received your enquiry and will be in touch within 48 hours.<br><br>In the meantime, explore more of our work or follow our journey on <a href="https://www.instagram.com/everything.unscripted" target="_blank" style="color:var(--ink);">Instagram</a>.</p>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <!-- FAQ -->
+  <div class="faq">
+    <div class="faq-inner">
+      <p class="section-label" style="margin-bottom:40px;">Common questions</p>
+      <div class="faq-item">
+        <button class="faq-question" onclick="toggleFaq(this)">How many weddings do you take per year? <span class="faq-toggle">+</span></button>
+        <div class="faq-answer"><div class="faq-answer-inner">We work with 20–25 weddings annually to maintain creative quality and give every couple our full attention. This intentional limit is how we ensure that no wedding feels rushed or treated as routine.</div></div>
+      </div>
+      <div class="faq-item">
+        <button class="faq-question" onclick="toggleFaq(this)">Do you travel for weddings? <span class="faq-toggle">+</span></button>
+        <div class="faq-answer"><div class="faq-answer-inner">Yes. We've documented weddings across India and internationally — from Goa to Dubai, Rajasthan to Mussoorie. Travel logistics and costs are discussed during your consultation and are factored into the coverage plan.</div></div>
+      </div>
+      <div class="faq-item">
+        <button class="faq-question" onclick="toggleFaq(this)">What's included in your coverage? <span class="faq-toggle">+</span></button>
+        <div class="faq-answer"><div class="faq-answer-inner">Every wedding is custom. We don't offer fixed packages because no two weddings are the same. During our initial conversation, we'll understand your timeline, traditions, and needs — and build a coverage plan around that. Deliverables typically include edited photographs, and optionally a highlight film.</div></div>
+      </div>
+      <div class="faq-item">
+        <button class="faq-question" onclick="toggleFaq(this)">Do you do pre-wedding shoots? <span class="faq-toggle">+</span></button>
+        <div class="faq-answer"><div class="faq-answer-inner">Only when it serves the larger wedding story. We prefer documentary coverage over staged sessions. That said, some couples find it valuable — both as a way to relax in front of the camera and to capture a quiet chapter before the celebration begins.</div></div>
+      </div>
+      <div class="faq-item">
+        <button class="faq-question" onclick="toggleFaq(this)">What is your turnaround time? <span class="faq-toggle">+</span></button>
+        <div class="faq-answer"><div class="faq-answer-inner">8–12 weeks for your final gallery, delivered through a private, password-protected online gallery. Films, where applicable, follow a separate timeline discussed at booking.</div></div>
+      </div>
+      <div class="faq-item">
+        <button class="faq-question" onclick="toggleFaq(this)">What if our wedding involves multiple ceremonies or traditions? <span class="faq-toggle">+</span></button>
+        <div class="faq-answer"><div class="faq-answer-inner">That's exactly what we're built for. Hindu, Christian, Sikh, Muslim, interfaith, or any combination — each ceremony carries its own grammar, and we take the time to become fluent in yours before we arrive. Cultural fluency isn't an add-on; it's central to how we work.</div></div>
+      </div>
+    </div>
+  </div>
+</div>
+
+<script>
+  /* ─── NAVIGATION ─────────────────────────── */
+  let currentPage = 'home';
+
+  function navigate(page) {
+    if (page === currentPage) { window.scrollTo({ top: 0, behavior: 'smooth' }); return; }
+
+    const t = document.getElementById('transition');
+    t.classList.add('entering');
+
+    setTimeout(() => {
+      document.querySelectorAll('.page').forEach(p => p.classList.remove('active'));
+      document.getElementById('page-' + page).classList.add('active');
+      currentPage = page;
+      window.scrollTo({ top: 0, behavior: 'instant' });
+      updateNavLinks(page);
+      initReveal();
+
+      t.classList.remove('entering');
+      t.classList.add('exiting');
+      setTimeout(() => t.classList.remove('exiting'), 500);
+    }, 400);
+  }
+
+  function updateNavLinks(page) {
+    document.querySelectorAll('.nav-link').forEach(a => {
+      a.classList.toggle('active', a.dataset.page === page);
+    });
+  }
+
+  /* Scroll behavior */
+  window.addEventListener('scroll', () => {
+    document.getElementById('nav').classList.toggle('scrolled', window.scrollY > 40);
+  });
+
+  /* ─── MOBILE MENU ────────────────────────── */
+  function toggleMenu() {
+    document.getElementById('hamburger').classList.toggle('open');
+    document.getElementById('mobileMenu').classList.toggle('open');
+  }
+
+  /* ─── TESTIMONIALS ───────────────────────── */
+  let slideIndex = 0;
+  function goToSlide(i) {
+    slideIndex = i;
+    document.getElementById('testimonialTrack').style.transform = `translateX(-${i * 100}%)`;
+    document.querySelectorAll('.testimonial-dot').forEach((d, idx) => d.classList.toggle('active', idx === i));
+  }
+
+  setInterval(() => {
+    const dots = document.querySelectorAll('.testimonial-dot');
+    if (dots.length) goToSlide((slideIndex + 1) % dots.length);
+  }, 5000);
+
+  /* ─── SCROLL REVEAL ──────────────────────── */
+  function initReveal() {
+    setTimeout(() => {
+      const observer = new IntersectionObserver((entries) => {
+        entries.forEach(e => { if (e.isIntersecting) { e.target.classList.add('visible'); observer.unobserve(e.target); } });
+      }, { threshold: 0.1, rootMargin: '0px 0px -60px 0px' });
+      document.querySelectorAll('#page-' + currentPage + ' .reveal').forEach(el => observer.observe(el));
+    }, 100);
+  }
+  initReveal();
+
+  /* ─── WORK FILTER ────────────────────────── */
+  function filterWork(btn, category) {
+    document.querySelectorAll('.filter-btn').forEach(b => b.classList.remove('active'));
+    btn.classList.add('active');
+
+    document.querySelectorAll('.portfolio-item').forEach(item => {
+      const cats = item.dataset.category || '';
+      const show = category === 'all' || cats.includes(category);
+      item.style.display = show ? 'block' : 'none';
+    });
+  }
+
+  /* ─── FAQ ────────────────────────────────── */
+  function toggleFaq(btn) {
+    const item = btn.closest('.faq-item');
+    const wasOpen = item.classList.contains('open');
+    document.querySelectorAll('.faq-item.open').forEach(i => i.classList.remove('open'));
+    if (!wasOpen) item.classList.add('open');
+  }
+
+  /* ─── FORM SUBMIT ────────────────────────── */
+  function submitForm(e) {
+    e.preventDefault();
+    const btn = e.target.querySelector('.form-submit');
+    btn.textContent = 'Sending...';
+    btn.disabled = true;
+
+    setTimeout(() => {
+      document.getElementById('contactForm').style.display = 'none';
+      document.getElementById('successMessage').classList.add('show');
+    }, 1200);
+  }
+</script>
+</body>
+</html>
